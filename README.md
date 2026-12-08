@@ -25,8 +25,8 @@ This repository documents my progress in learning SQL using PostgreSQL, practisi
 | Day | Topics | Status |
 |---|---|---|
 | Day 1 | SQL Fundamentals | Completed |
-| Day 2 | Aggregate Functions | Upcoming |
-| Day 3 | GROUP BY and HAVING | Upcoming |
+| Day 2 | Aggregate Functions, GROUP BY, HAVING | Completed |
+| Day 3 | SQL Joins | Upcoming |
 
 ## Repository Structure
 
