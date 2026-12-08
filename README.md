@@ -28,16 +28,6 @@ This repository documents my progress in learning SQL using PostgreSQL, practisi
 | Day 2 | Aggregate Functions, GROUP BY, HAVING | Completed |
 | Day 3 | SQL Joins | Upcoming |
 
-## Repository Structure
-
-```text
-SQL-Mastery-Lab/
-├── README.md
-├── Day-01-SQL-Fundamentals/
-│   └── day01_practice.sql
-└── Projects/
-```
-
 ## About This Repository
 
 This is an ongoing learning project. I will regularly add SQL exercises, practical examples, notes, and real-world projects as I improve my skills.
